@@ -1,2 +1,52 @@
-# n8n-form-to-email-automation
-Automated customer enquiry processing using n8n, Google Sheets and Gmail.
+# Automated Form-to-Email System
+
+## Project Overview
+
+This project automates customer enquiry handling using **n8n**, Google Sheets and Gmail.
+
+When a customer submits an enquiry form, the workflow automatically:
+
+1. Collects the customer's details.
+2. Stores the enquiry in Google Sheets.
+3. Sends an acknowledgement email to the customer.
+4. Sends a notification email to the business owner.
+
+## Workflow Architecture
+
+```mermaid
+flowchart TD
+    A[Customer submits enquiry form] --> B[n8n Form Trigger]
+    B --> C[Google Sheets - Append Row]
+    C --> D[Gmail - Customer Confirmation]
+    D --> E[Gmail - Business Notification]
+```
+
+## Technologies Used
+
+- n8n – Workflow automation
+- Google Sheets – Enquiry database
+- Gmail – Automated email notifications
+- Docker – Local n8n deployment
+
+## Workflow Features
+
+- Automated enquiry collection
+- Google Sheets data storage
+- Customer confirmation emails
+- Business owner notifications
+- Automated workflow execution
+
+## Project Status
+
+Completed and tested successfully using a locally hosted n8n instance.
+
+## Future Improvements
+
+- Add error handling and retry mechanisms.
+- Add duplicate enquiry detection.
+- Improve email templates.
+- Add customer enquiry status tracking.
+
+## Disclaimer
+
+This repository contains a sanitized workflow export. No API keys, OAuth credentials or private customer information should be included.
